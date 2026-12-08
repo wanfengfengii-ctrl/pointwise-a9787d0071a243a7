@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [
+    "python3",
+    "-B",
+    "-c",
+    "import railtrace; print('railtrace', railtrace.__version__, 'ready')"
+  ],
+  "verify": [
+    "python3",
+    "-B",
+    "verify.py"
+  ],
+  "demo": [
+    "python3",
+    "-B",
+    "demo.py"
+  ]
+}
